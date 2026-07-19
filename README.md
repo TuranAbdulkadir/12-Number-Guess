@@ -1,5 +1,14 @@
-# 🎲 Number Guessing Game
-A classic game where the computer picks a random number between 1-100, and the user tries to guess it with hints (High/Low).
+> **Note:** This is a small learning exercise. For my comprehensive Python projects collection, see [Python-Beginner-Projects](https://github.com/TuranAbdulkadir/Python-Beginner-Projects).
+
+# Number Guessing Game
+
+A terminal-based number guessing game with hints.
 
 ## Usage
-Run `python main.py`
+To run the game:
+```bash
+python main.py
+```
+
+## Author
+**Abdulkadir Turan**
